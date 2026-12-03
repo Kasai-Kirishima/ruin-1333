@@ -1,0 +1,10 @@
+{
+  "name": "Ruins 1333",
+  "short_name": "Ruins 1333",
+  "description": "Фэнтезийная ролевая игра",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11130f",
+  "theme_color": "#11130f",
+  "lang": "ru"
+}
